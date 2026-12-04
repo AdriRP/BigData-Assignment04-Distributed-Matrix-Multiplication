@@ -1,0 +1,603 @@
+﻿basic w=1 t=1 n=500: cpus 0
+    warmup   #0:     1.2234 s
+    warmup   #1:     1.2248 s
+    warmup   #2:     1.2379 s
+    measured #0:     1.2159 s
+    measured #1:     1.2187 s
+    measured #2:     1.2220 s
+    measured #3:     1.2158 s
+    measured #4:     1.2349 s
+seq w=1 t=1 n=500: cpus 0
+    warmup   #0:     0.1183 s
+    warmup   #1:     0.1213 s
+    warmup   #2:     0.1268 s
+    measured #0:     0.1343 s
+    measured #1:     0.1253 s
+    measured #2:     0.1217 s
+    measured #3:     0.1179 s
+    measured #4:     0.1275 s
+par w=1 t=1 n=500: cpus 0
+    warmup   #0:     0.1273 s
+    warmup   #1:     0.1218 s
+    warmup   #2:     0.1285 s
+    measured #0:     0.1223 s
+    measured #1:     0.1165 s
+    measured #2:     0.1167 s
+    measured #3:     0.1212 s
+    measured #4:     0.1206 s
+par w=1 t=2 n=500: cpus 0 2
+    warmup   #0:     0.0927 s
+    warmup   #1:     0.0843 s
+    warmup   #2:     0.0728 s
+    measured #0:     0.0768 s
+    measured #1:     0.0749 s
+    measured #2:     0.0805 s
+    measured #3:     0.0733 s
+    measured #4:     0.0763 s
+par w=1 t=4 n=500: cpus 0 2 4 6
+    warmup   #0:     0.0353 s
+    warmup   #1:     0.0367 s
+    warmup   #2:     0.0412 s
+    measured #0:     0.0403 s
+    measured #1:     0.0382 s
+    measured #2:     0.0396 s
+    measured #3:     0.0381 s
+    measured #4:     0.0357 s
+par w=1 t=8 n=500: cpus 0 2 4 6 8 10 12 14
+    warmup   #0:     0.0212 s
+    warmup   #1:     0.0232 s
+    warmup   #2:     0.0231 s
+    measured #0:     0.0240 s
+    measured #1:     0.0218 s
+    measured #2:     0.0207 s
+    measured #3:     0.0220 s
+    measured #4:     0.0247 s
+par w=1 t=16 n=500: cpus 0 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30
+    warmup   #0:     0.0172 s
+    warmup   #1:     0.0167 s
+    warmup   #2:     0.0188 s
+    measured #0:     0.0166 s
+    measured #1:     0.0164 s
+    measured #2:     0.0164 s
+    measured #3:     0.0190 s
+    measured #4:     0.0161 s
+dist w=1 t=1 n=500: starting 1 worker(s)
+  cluster ready in 10.4 s
+    warmup   #0:     0.4092 s  (distribute 0.151, compute 0.213, collect 0.045)
+    warmup   #1:     0.1085 s  (distribute 0.032, compute 0.066, collect 0.010)
+    warmup   #2:     0.0797 s  (distribute 0.020, compute 0.052, collect 0.007)
+    measured #0:     0.0721 s  (distribute 0.017, compute 0.046, collect 0.009)
+    measured #1:     0.0794 s  (distribute 0.021, compute 0.050, collect 0.008)
+    measured #2:     0.0744 s  (distribute 0.024, compute 0.043, collect 0.007)
+    measured #3:     0.0724 s  (distribute 0.015, compute 0.051, collect 0.006)
+    measured #4:     0.1060 s  (distribute 0.017, compute 0.081, collect 0.007)
+dist w=2 t=1 n=500: starting 2 worker(s)
+  cluster ready in 18.3 s
+    warmup   #0:     0.3866 s  (distribute 0.148, compute 0.194, collect 0.045)
+    warmup   #1:     0.0885 s  (distribute 0.020, compute 0.060, collect 0.009)
+    warmup   #2:     0.0735 s  (distribute 0.019, compute 0.049, collect 0.006)
+    measured #0:     0.0634 s  (distribute 0.016, compute 0.042, collect 0.006)
+    measured #1:     0.0711 s  (distribute 0.018, compute 0.047, collect 0.006)
+    measured #2:     0.0600 s  (distribute 0.015, compute 0.039, collect 0.006)
+    measured #3:     0.0546 s  (distribute 0.015, compute 0.035, collect 0.005)
+    measured #4:     0.0655 s  (distribute 0.022, compute 0.039, collect 0.005)
+dist w=4 t=1 n=500: starting 4 worker(s)
+  cluster ready in 20.1 s
+    warmup   #0:     0.3984 s  (distribute 0.160, compute 0.186, collect 0.053)
+    warmup   #1:     0.0969 s  (distribute 0.016, compute 0.072, collect 0.010)
+    warmup   #2:     0.0820 s  (distribute 0.019, compute 0.056, collect 0.007)
+    measured #0:     0.0578 s  (distribute 0.013, compute 0.034, collect 0.012)
+    measured #1:     0.0635 s  (distribute 0.012, compute 0.040, collect 0.012)
+    measured #2:     0.0586 s  (distribute 0.014, compute 0.039, collect 0.005)
+    measured #3:     0.0597 s  (distribute 0.015, compute 0.040, collect 0.006)
+    measured #4:     0.0716 s  (distribute 0.013, compute 0.052, collect 0.007)
+dist w=8 t=1 n=500: starting 8 worker(s)
+  cluster ready in 25.2 s
+    warmup   #0:     0.4353 s  (distribute 0.194, compute 0.188, collect 0.053)
+    warmup   #1:     0.0941 s  (distribute 0.015, compute 0.068, collect 0.011)
+    warmup   #2:     0.0743 s  (distribute 0.025, compute 0.042, collect 0.007)
+    measured #0:     0.0685 s  (distribute 0.020, compute 0.043, collect 0.005)
+    measured #1:     0.0624 s  (distribute 0.013, compute 0.043, collect 0.007)
+    measured #2:     0.0502 s  (distribute 0.013, compute 0.032, collect 0.005)
+    measured #3:     0.0536 s  (distribute 0.016, compute 0.030, collect 0.008)
+    measured #4:     0.0555 s  (distribute 0.012, compute 0.037, collect 0.006)
+dist w=16 t=1 n=500: starting 16 worker(s)
+  cluster ready in 34.1 s
+    warmup   #0:     0.5147 s  (distribute 0.244, compute 0.228, collect 0.043)
+    warmup   #1:     0.1184 s  (distribute 0.024, compute 0.084, collect 0.010)
+    warmup   #2:     0.1148 s  (distribute 0.026, compute 0.080, collect 0.009)
+    measured #0:     0.0979 s  (distribute 0.028, compute 0.064, collect 0.006)
+    measured #1:     0.0870 s  (distribute 0.014, compute 0.065, collect 0.008)
+    measured #2:     0.0820 s  (distribute 0.013, compute 0.061, collect 0.008)
+    measured #3:     0.0771 s  (distribute 0.015, compute 0.055, collect 0.007)
+    measured #4:     0.0910 s  (distribute 0.018, compute 0.067, collect 0.007)
+dist w=1 t=16 n=500: starting 1 worker(s)
+  cluster ready in 9.9 s
+    warmup   #0:     0.3811 s  (distribute 0.155, compute 0.179, collect 0.047)
+    warmup   #1:     0.0668 s  (distribute 0.025, compute 0.033, collect 0.009)
+    warmup   #2:     0.0584 s  (distribute 0.020, compute 0.027, collect 0.011)
+    measured #0:     0.0560 s  (distribute 0.021, compute 0.029, collect 0.006)
+    measured #1:     0.0642 s  (distribute 0.024, compute 0.034, collect 0.007)
+    measured #2:     0.0367 s  (distribute 0.014, compute 0.016, collect 0.007)
+    measured #3:     0.0383 s  (distribute 0.013, compute 0.020, collect 0.006)
+    measured #4:     0.0441 s  (distribute 0.022, compute 0.017, collect 0.006)
+dist w=2 t=8 n=500: starting 2 worker(s)
+  cluster ready in 17.0 s
+    warmup   #0:     0.3261 s  (distribute 0.140, compute 0.142, collect 0.044)
+    warmup   #1:     0.0487 s  (distribute 0.013, compute 0.026, collect 0.010)
+    warmup   #2:     0.0450 s  (distribute 0.018, compute 0.020, collect 0.006)
+    measured #0:     0.0472 s  (distribute 0.015, compute 0.017, collect 0.015)
+    measured #1:     0.0391 s  (distribute 0.013, compute 0.020, collect 0.006)
+    measured #2:     0.0405 s  (distribute 0.013, compute 0.021, collect 0.006)
+    measured #3:     0.0410 s  (distribute 0.012, compute 0.023, collect 0.005)
+    measured #4:     0.0423 s  (distribute 0.014, compute 0.021, collect 0.007)
+dist w=4 t=4 n=500: starting 4 worker(s)
+  cluster ready in 18.9 s
+    warmup   #0:     0.3417 s  (distribute 0.164, compute 0.128, collect 0.050)
+    warmup   #1:     0.0481 s  (distribute 0.014, compute 0.023, collect 0.011)
+    warmup   #2:     0.0494 s  (distribute 0.019, compute 0.024, collect 0.006)
+    measured #0:     0.0414 s  (distribute 0.019, compute 0.017, collect 0.005)
+    measured #1:     0.0346 s  (distribute 0.013, compute 0.016, collect 0.005)
+    measured #2:     0.0407 s  (distribute 0.015, compute 0.020, collect 0.006)
+    measured #3:     0.0371 s  (distribute 0.013, compute 0.017, collect 0.007)
+    measured #4:     0.0345 s  (distribute 0.012, compute 0.018, collect 0.005)
+dist w=8 t=2 n=500: starting 8 worker(s)
+  cluster ready in 25.0 s
+    warmup   #0:     0.4078 s  (distribute 0.180, compute 0.172, collect 0.056)
+    warmup   #1:     0.0695 s  (distribute 0.015, compute 0.045, collect 0.010)
+    warmup   #2:     0.0933 s  (distribute 0.035, compute 0.050, collect 0.009)
+    measured #0:     0.0565 s  (distribute 0.014, compute 0.036, collect 0.006)
+    measured #1:     0.0644 s  (distribute 0.013, compute 0.045, collect 0.006)
+    measured #2:     0.0685 s  (distribute 0.017, compute 0.047, collect 0.005)
+    measured #3:     0.0563 s  (distribute 0.012, compute 0.038, collect 0.005)
+    measured #4:     0.0534 s  (distribute 0.014, compute 0.035, collect 0.005)
+basic w=1 t=1 n=1000: cpus 0
+    warmup   #0:     2.2976 s
+    warmup   #1:     2.3274 s
+    warmup   #2:     2.3738 s
+    measured #0:     2.2932 s
+    measured #1:     2.3279 s
+    measured #2:     2.2178 s
+    measured #3:     2.2663 s
+    measured #4:     2.2229 s
+seq w=1 t=1 n=1000: cpus 0
+    warmup   #0:     0.2012 s
+    warmup   #1:     0.2033 s
+    warmup   #2:     0.2060 s
+    measured #0:     0.2055 s
+    measured #1:     0.1996 s
+    measured #2:     0.1963 s
+    measured #3:     0.2055 s
+    measured #4:     0.1981 s
+par w=1 t=1 n=1000: cpus 0
+    warmup   #0:     0.2024 s
+    warmup   #1:     0.2048 s
+    warmup   #2:     0.2053 s
+    measured #0:     0.2049 s
+    measured #1:     0.2015 s
+    measured #2:     0.2016 s
+    measured #3:     0.2006 s
+    measured #4:     0.1999 s
+par w=1 t=2 n=1000: cpus 0 2
+    warmup   #0:     0.1080 s
+    warmup   #1:     0.1119 s
+    warmup   #2:     0.1102 s
+    measured #0:     0.2090 s
+    measured #1:     0.1075 s
+    measured #2:     0.1093 s
+    measured #3:     0.1077 s
+    measured #4:     0.1698 s
+par w=1 t=4 n=1000: cpus 0 2 4 6
+    warmup   #0:     0.0652 s
+    warmup   #1:     0.0596 s
+    warmup   #2:     0.1083 s
+    measured #0:     0.0571 s
+    measured #1:     0.0604 s
+    measured #2:     0.0548 s
+    measured #3:     0.0593 s
+    measured #4:     0.0685 s
+par w=1 t=8 n=1000: cpus 0 2 4 6 8 10 12 14
+    warmup   #0:     0.0308 s
+    warmup   #1:     0.0438 s
+    warmup   #2:     0.0336 s
+    measured #0:     0.0379 s
+    measured #1:     0.0310 s
+    measured #2:     0.0410 s
+    measured #3:     0.0352 s
+    measured #4:     0.0351 s
+par w=1 t=16 n=1000: cpus 0 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30
+    warmup   #0:     0.0251 s
+    warmup   #1:     0.0229 s
+    warmup   #2:     0.0240 s
+    measured #0:     0.0216 s
+    measured #1:     0.0232 s
+    measured #2:     0.0247 s
+    measured #3:     0.0245 s
+    measured #4:     0.0207 s
+dist w=1 t=1 n=1000: starting 1 worker(s)
+  cluster ready in 9.8 s
+    warmup   #0:     0.7784 s  (distribute 0.212, compute 0.498, collect 0.068)
+    warmup   #1:     0.4431 s  (distribute 0.097, compute 0.319, collect 0.027)
+    warmup   #2:     0.3338 s  (distribute 0.050, compute 0.264, collect 0.019)
+    measured #0:     0.3705 s  (distribute 0.047, compute 0.297, collect 0.026)
+    measured #1:     0.4443 s  (distribute 0.068, compute 0.351, collect 0.025)
+    measured #2:     0.3154 s  (distribute 0.035, compute 0.260, collect 0.021)
+    measured #3:     0.3598 s  (distribute 0.090, compute 0.252, collect 0.018)
+    measured #4:     0.3002 s  (distribute 0.035, compute 0.248, collect 0.017)
+dist w=2 t=1 n=1000: starting 2 worker(s)
+  cluster ready in 18.0 s
+    warmup   #0:     0.6595 s  (distribute 0.195, compute 0.397, collect 0.068)
+    warmup   #1:     0.3676 s  (distribute 0.073, compute 0.270, collect 0.024)
+    warmup   #2:     0.3215 s  (distribute 0.046, compute 0.259, collect 0.017)
+    measured #0:     0.2937 s  (distribute 0.042, compute 0.227, collect 0.025)
+    measured #1:     0.3060 s  (distribute 0.068, compute 0.216, collect 0.022)
+    measured #2:     0.2619 s  (distribute 0.035, compute 0.210, collect 0.017)
+    measured #3:     0.2445 s  (distribute 0.037, compute 0.192, collect 0.016)
+    measured #4:     0.2644 s  (distribute 0.066, compute 0.183, collect 0.016)
+dist w=4 t=1 n=1000: starting 4 worker(s)
+  cluster ready in 19.4 s
+    warmup   #0:     0.6004 s  (distribute 0.213, compute 0.315, collect 0.073)
+    warmup   #1:     0.3347 s  (distribute 0.078, compute 0.226, collect 0.030)
+    warmup   #2:     0.2322 s  (distribute 0.047, compute 0.165, collect 0.020)
+    measured #0:     0.2412 s  (distribute 0.042, compute 0.172, collect 0.027)
+    measured #1:     0.2976 s  (distribute 0.081, compute 0.198, collect 0.019)
+    measured #2:     0.2199 s  (distribute 0.041, compute 0.162, collect 0.017)
+    measured #3:     0.2513 s  (distribute 0.038, compute 0.198, collect 0.016)
+    measured #4:     0.2296 s  (distribute 0.050, compute 0.156, collect 0.024)
+dist w=8 t=1 n=1000: starting 8 worker(s)
+  cluster ready in 25.9 s
+    warmup   #0:     0.6637 s  (distribute 0.240, compute 0.350, collect 0.074)
+    warmup   #1:     0.3690 s  (distribute 0.113, compute 0.220, collect 0.036)
+    warmup   #2:     0.2721 s  (distribute 0.049, compute 0.205, collect 0.018)
+    measured #0:     0.2740 s  (distribute 0.053, compute 0.182, collect 0.038)
+    measured #1:     0.3139 s  (distribute 0.094, compute 0.201, collect 0.019)
+    measured #2:     0.2370 s  (distribute 0.041, compute 0.179, collect 0.017)
+    measured #3:     0.2272 s  (distribute 0.039, compute 0.170, collect 0.019)
+    measured #4:     0.2687 s  (distribute 0.064, compute 0.176, collect 0.029)
+dist w=16 t=1 n=1000: starting 16 worker(s)
+  cluster ready in 34.8 s
+    warmup   #0:     0.8560 s  (distribute 0.332, compute 0.420, collect 0.104)
+    warmup   #1:     0.4030 s  (distribute 0.090, compute 0.288, collect 0.025)
+    warmup   #2:     0.3639 s  (distribute 0.064, compute 0.284, collect 0.017)
+    measured #0:     0.3209 s  (distribute 0.037, compute 0.267, collect 0.017)
+    measured #1:     0.2961 s  (distribute 0.040, compute 0.228, collect 0.028)
+    measured #2:     0.3164 s  (distribute 0.064, compute 0.236, collect 0.016)
+    measured #3:     0.3171 s  (distribute 0.039, compute 0.262, collect 0.016)
+    measured #4:     0.3083 s  (distribute 0.042, compute 0.241, collect 0.025)
+dist w=1 t=16 n=1000: starting 1 worker(s)
+  cluster ready in 10.4 s
+    warmup   #0:     0.5823 s  (distribute 0.236, compute 0.264, collect 0.083)
+    warmup   #1:     0.2309 s  (distribute 0.095, compute 0.099, collect 0.037)
+    warmup   #2:     0.1312 s  (distribute 0.042, compute 0.070, collect 0.019)
+    measured #0:     0.1663 s  (distribute 0.049, compute 0.087, collect 0.030)
+    measured #1:     0.2071 s  (distribute 0.098, compute 0.090, collect 0.019)
+    measured #2:     0.1538 s  (distribute 0.048, compute 0.090, collect 0.016)
+    measured #3:     0.1530 s  (distribute 0.048, compute 0.088, collect 0.017)
+    measured #4:     0.1497 s  (distribute 0.049, compute 0.082, collect 0.019)
+dist w=2 t=8 n=1000: starting 2 worker(s)
+  cluster ready in 17.4 s
+    warmup   #0:     0.4868 s  (distribute 0.210, compute 0.205, collect 0.073)
+    warmup   #1:     0.1855 s  (distribute 0.076, compute 0.081, collect 0.028)
+    warmup   #2:     0.1413 s  (distribute 0.044, compute 0.079, collect 0.019)
+    measured #0:     0.1333 s  (distribute 0.041, compute 0.066, collect 0.026)
+    measured #1:     0.1606 s  (distribute 0.076, compute 0.062, collect 0.022)
+    measured #2:     0.1347 s  (distribute 0.043, compute 0.072, collect 0.021)
+    measured #3:     0.1195 s  (distribute 0.037, compute 0.064, collect 0.018)
+    measured #4:     0.1201 s  (distribute 0.036, compute 0.066, collect 0.018)
+dist w=4 t=4 n=1000: starting 4 worker(s)
+  cluster ready in 19.0 s
+    warmup   #0:     0.5173 s  (distribute 0.221, compute 0.227, collect 0.069)
+    warmup   #1:     0.1893 s  (distribute 0.067, compute 0.098, collect 0.025)
+    warmup   #2:     0.1404 s  (distribute 0.044, compute 0.078, collect 0.018)
+    measured #0:     0.1789 s  (distribute 0.052, compute 0.094, collect 0.033)
+    measured #1:     0.2096 s  (distribute 0.105, compute 0.085, collect 0.020)
+    measured #2:     0.1505 s  (distribute 0.035, compute 0.097, collect 0.019)
+    measured #3:     0.1613 s  (distribute 0.042, compute 0.098, collect 0.021)
+    measured #4:     0.1860 s  (distribute 0.040, compute 0.122, collect 0.024)
+dist w=8 t=2 n=1000: starting 8 worker(s)
+  cluster ready in 24.8 s
+    warmup   #0:     0.6290 s  (distribute 0.268, compute 0.278, collect 0.082)
+    warmup   #1:     0.2678 s  (distribute 0.093, compute 0.142, collect 0.032)
+    warmup   #2:     0.2106 s  (distribute 0.053, compute 0.137, collect 0.021)
+    measured #0:     0.2301 s  (distribute 0.071, compute 0.119, collect 0.040)
+    measured #1:     0.2335 s  (distribute 0.091, compute 0.123, collect 0.019)
+    measured #2:     0.1825 s  (distribute 0.042, compute 0.121, collect 0.019)
+    measured #3:     0.1777 s  (distribute 0.035, compute 0.120, collect 0.023)
+    measured #4:     0.2054 s  (distribute 0.035, compute 0.139, collect 0.031)
+basic w=1 t=1 n=2000: cpus 0
+    warmup   #0:   111.6948 s
+    warmup   #1:   108.3715 s
+    warmup   #2:    99.0322 s
+    measured #0:    92.9574 s
+    measured #1:    92.7971 s
+    measured #2:    92.3112 s
+    measured #3:    92.7532 s
+    measured #4:    93.2770 s
+seq w=1 t=1 n=2000: cpus 0
+    warmup   #0:     1.7133 s
+    warmup   #1:     1.6860 s
+    warmup   #2:     1.6780 s
+    measured #0:     1.6970 s
+    measured #1:     1.7300 s
+    measured #2:     1.7189 s
+    measured #3:     1.7166 s
+    measured #4:     1.6703 s
+par w=1 t=1 n=2000: cpus 0
+    warmup   #0:     1.7753 s
+    warmup   #1:     1.7896 s
+    warmup   #2:     1.8099 s
+    measured #0:     1.7626 s
+    measured #1:     1.7429 s
+    measured #2:     1.7346 s
+    measured #3:     1.7024 s
+    measured #4:     1.7065 s
+par w=1 t=2 n=2000: cpus 0 2
+    warmup   #0:     0.8577 s
+    warmup   #1:     0.8819 s
+    warmup   #2:     0.8483 s
+    measured #0:     0.8404 s
+    measured #1:     0.8836 s
+    measured #2:     0.8811 s
+    measured #3:     0.8837 s
+    measured #4:     0.8751 s
+par w=1 t=4 n=2000: cpus 0 2 4 6
+    warmup   #0:     0.4708 s
+    warmup   #1:     0.4527 s
+    warmup   #2:     0.4847 s
+    measured #0:     0.5370 s
+    measured #1:     0.4414 s
+    measured #2:     0.4565 s
+    measured #3:     0.4465 s
+    measured #4:     0.4529 s
+par w=1 t=8 n=2000: cpus 0 2 4 6 8 10 12 14
+    warmup   #0:     0.2584 s
+    warmup   #1:     0.2756 s
+    warmup   #2:     0.3324 s
+    measured #0:     0.2534 s
+    measured #1:     0.2589 s
+    measured #2:     0.2457 s
+    measured #3:     0.2469 s
+    measured #4:     0.2597 s
+par w=1 t=16 n=2000: cpus 0 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30
+    warmup   #0:     0.1577 s
+    warmup   #1:     0.1630 s
+    warmup   #2:     0.1524 s
+    measured #0:     0.1576 s
+    measured #1:     0.1616 s
+    measured #2:     0.1612 s
+    measured #3:     0.1570 s
+    measured #4:     0.1568 s
+dist w=1 t=1 n=2000: starting 1 worker(s)
+  cluster ready in 10.7 s
+    warmup   #0:     2.9910 s  (distribute 0.485, compute 2.340, collect 0.166)
+    warmup   #1:     2.5284 s  (distribute 0.343, compute 2.097, collect 0.088)
+    warmup   #2:     2.1313 s  (distribute 0.185, compute 1.863, collect 0.083)
+    measured #0:     2.1518 s  (distribute 0.155, compute 1.934, collect 0.063)
+    measured #1:     2.1966 s  (distribute 0.138, compute 1.983, collect 0.076)
+    measured #2:     2.4379 s  (distribute 0.174, compute 2.171, collect 0.092)
+    measured #3:     2.0656 s  (distribute 0.144, compute 1.840, collect 0.082)
+    measured #4:     2.1223 s  (distribute 0.138, compute 1.917, collect 0.067)
+dist w=2 t=1 n=2000: starting 2 worker(s)
+  cluster ready in 18.4 s
+    warmup   #0:     2.1989 s  (distribute 0.398, compute 1.620, collect 0.181)
+    warmup   #1:     1.6106 s  (distribute 0.345, compute 1.186, collect 0.080)
+    warmup   #2:     1.5689 s  (distribute 0.189, compute 1.303, collect 0.076)
+    measured #0:     1.4277 s  (distribute 0.180, compute 1.183, collect 0.065)
+    measured #1:     1.3742 s  (distribute 0.201, compute 1.114, collect 0.059)
+    measured #2:     1.5560 s  (distribute 0.138, compute 1.346, collect 0.073)
+    measured #3:     1.4218 s  (distribute 0.131, compute 1.207, collect 0.083)
+    measured #4:     1.3387 s  (distribute 0.140, compute 1.133, collect 0.066)
+dist w=4 t=1 n=2000: starting 4 worker(s)
+  cluster ready in 20.2 s
+    warmup   #0:     1.7030 s  (distribute 0.365, compute 1.148, collect 0.190)
+    warmup   #1:     1.2116 s  (distribute 0.392, compute 0.753, collect 0.066)
+    warmup   #2:     0.9897 s  (distribute 0.213, compute 0.711, collect 0.065)
+    measured #0:     0.9372 s  (distribute 0.128, compute 0.737, collect 0.073)
+    measured #1:     0.9348 s  (distribute 0.146, compute 0.708, collect 0.081)
+    measured #2:     1.1864 s  (distribute 0.148, compute 0.971, collect 0.068)
+    measured #3:     1.3200 s  (distribute 0.189, compute 1.061, collect 0.070)
+    measured #4:     0.9909 s  (distribute 0.131, compute 0.800, collect 0.060)
+dist w=8 t=1 n=2000: starting 8 worker(s)
+  cluster ready in 25.1 s
+    warmup   #0:     1.7961 s  (distribute 0.472, compute 1.097, collect 0.227)
+    warmup   #1:     1.1817 s  (distribute 0.347, compute 0.744, collect 0.090)
+    warmup   #2:     0.9289 s  (distribute 0.202, compute 0.667, collect 0.060)
+    measured #0:     0.8843 s  (distribute 0.161, compute 0.660, collect 0.064)
+    measured #1:     0.8941 s  (distribute 0.139, compute 0.698, collect 0.057)
+    measured #2:     1.0445 s  (distribute 0.161, compute 0.817, collect 0.067)
+    measured #3:     0.8946 s  (distribute 0.143, compute 0.667, collect 0.084)
+    measured #4:     0.9631 s  (distribute 0.194, compute 0.712, collect 0.058)
+dist w=16 t=1 n=2000: starting 16 worker(s)
+  cluster ready in 34.0 s
+    warmup   #0:     2.2712 s  (distribute 0.545, compute 1.452, collect 0.274)
+    warmup   #1:     1.7848 s  (distribute 0.467, compute 1.219, collect 0.099)
+    warmup   #2:     1.2076 s  (distribute 0.186, compute 0.954, collect 0.068)
+    measured #0:     1.3470 s  (distribute 0.164, compute 1.120, collect 0.064)
+    measured #1:     1.2648 s  (distribute 0.241, compute 0.961, collect 0.063)
+    measured #2:     1.1544 s  (distribute 0.164, compute 0.930, collect 0.061)
+    measured #3:     1.1382 s  (distribute 0.142, compute 0.933, collect 0.063)
+    measured #4:     1.0697 s  (distribute 0.177, compute 0.803, collect 0.089)
+dist w=1 t=16 n=2000: starting 1 worker(s)
+  cluster ready in 10.3 s
+    warmup   #0:     1.2130 s  (distribute 0.450, compute 0.598, collect 0.165)
+    warmup   #1:     0.6328 s  (distribute 0.242, compute 0.314, collect 0.076)
+    warmup   #2:     0.6708 s  (distribute 0.174, compute 0.438, collect 0.060)
+    measured #0:     0.6968 s  (distribute 0.297, compute 0.340, collect 0.059)
+    measured #1:     0.4448 s  (distribute 0.132, compute 0.253, collect 0.059)
+    measured #2:     0.4800 s  (distribute 0.174, compute 0.245, collect 0.061)
+    measured #3:     0.5435 s  (distribute 0.123, compute 0.310, collect 0.110)
+    measured #4:     0.4939 s  (distribute 0.168, compute 0.265, collect 0.061)
+dist w=2 t=8 n=2000: starting 2 worker(s)
+  cluster ready in 17.1 s
+    warmup   #0:     0.9752 s  (distribute 0.348, compute 0.484, collect 0.144)
+    warmup   #1:     0.7642 s  (distribute 0.251, compute 0.426, collect 0.087)
+    warmup   #2:     0.6575 s  (distribute 0.174, compute 0.422, collect 0.062)
+    measured #0:     0.6014 s  (distribute 0.142, compute 0.402, collect 0.058)
+    measured #1:     0.5765 s  (distribute 0.139, compute 0.377, collect 0.060)
+    measured #2:     0.6697 s  (distribute 0.139, compute 0.469, collect 0.061)
+    measured #3:     0.7694 s  (distribute 0.141, compute 0.534, collect 0.095)
+    measured #4:     0.7842 s  (distribute 0.192, compute 0.516, collect 0.076)
+dist w=4 t=4 n=2000: starting 4 worker(s)
+  cluster ready in 19.1 s
+    warmup   #0:     1.1371 s  (distribute 0.386, compute 0.547, collect 0.204)
+    warmup   #1:     0.8883 s  (distribute 0.321, compute 0.487, collect 0.081)
+    warmup   #2:     0.7038 s  (distribute 0.183, compute 0.460, collect 0.060)
+    measured #0:     0.5754 s  (distribute 0.160, compute 0.354, collect 0.061)
+    measured #1:     0.5885 s  (distribute 0.141, compute 0.391, collect 0.056)
+    measured #2:     0.6286 s  (distribute 0.127, compute 0.440, collect 0.062)
+    measured #3:     0.5884 s  (distribute 0.162, compute 0.352, collect 0.075)
+    measured #4:     0.5834 s  (distribute 0.133, compute 0.392, collect 0.059)
+dist w=8 t=2 n=2000: starting 8 worker(s)
+  cluster ready in 25.0 s
+    warmup   #0:     1.3143 s  (distribute 0.473, compute 0.647, collect 0.194)
+    warmup   #1:     0.8823 s  (distribute 0.304, compute 0.491, collect 0.088)
+    warmup   #2:     0.7183 s  (distribute 0.193, compute 0.464, collect 0.061)
+    measured #0:     0.6188 s  (distribute 0.141, compute 0.414, collect 0.064)
+    measured #1:     0.6659 s  (distribute 0.139, compute 0.464, collect 0.062)
+    measured #2:     0.6642 s  (distribute 0.126, compute 0.473, collect 0.065)
+    measured #3:     0.7041 s  (distribute 0.129, compute 0.507, collect 0.068)
+    measured #4:     0.5808 s  (distribute 0.132, compute 0.386, collect 0.062)
+seq w=1 t=1 n=4000: cpus 0
+    warmup   #0:    13.6835 s
+    warmup   #1:    13.5155 s
+    warmup   #2:    13.7248 s
+    measured #0:    13.6392 s
+    measured #1:    13.5623 s
+    measured #2:    13.3283 s
+    measured #3:    13.4139 s
+    measured #4:    13.5276 s
+par w=1 t=1 n=4000: cpus 0
+    warmup   #0:    13.9759 s
+    warmup   #1:    14.0269 s
+    warmup   #2:    13.8497 s
+    measured #0:    13.9278 s
+    measured #1:    13.8602 s
+    measured #2:    13.9360 s
+    measured #3:    13.9162 s
+    measured #4:    13.9778 s
+par w=1 t=2 n=4000: cpus 0 2
+    warmup   #0:     6.8935 s
+    warmup   #1:     7.0190 s
+    warmup   #2:     6.8906 s
+    measured #0:     6.9277 s
+    measured #1:     6.8104 s
+    measured #2:     6.6536 s
+    measured #3:     6.7412 s
+    measured #4:     6.8153 s
+par w=1 t=4 n=4000: cpus 0 2 4 6
+    warmup   #0:     3.4579 s
+    warmup   #1:     3.5364 s
+    warmup   #2:     3.4375 s
+    measured #0:     3.3873 s
+    measured #1:     3.4934 s
+    measured #2:     3.4262 s
+    measured #3:     3.4795 s
+    measured #4:     3.4412 s
+par w=1 t=8 n=4000: cpus 0 2 4 6 8 10 12 14
+    warmup   #0:     1.7849 s
+    warmup   #1:     1.7535 s
+    warmup   #2:     1.7762 s
+    measured #0:     1.7365 s
+    measured #1:     1.7975 s
+    measured #2:     1.7775 s
+    measured #3:     1.7262 s
+    measured #4:     1.7276 s
+par w=1 t=16 n=4000: cpus 0 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30
+    warmup   #0:     1.3238 s
+    warmup   #1:     1.3159 s
+    warmup   #2:     1.3361 s
+    measured #0:     1.4158 s
+    measured #1:     1.2927 s
+    measured #2:     1.3966 s
+    measured #3:     1.3765 s
+    measured #4:     1.3520 s
+dist w=1 t=1 n=4000: starting 1 worker(s)
+  cluster ready in 8.6 s
+    warmup   #0:    17.6475 s  (distribute 1.493, compute 15.520, collect 0.635)
+    warmup   #1:    15.2672 s  (distribute 0.693, compute 14.303, collect 0.271)
+    warmup   #2:    14.8444 s  (distribute 0.607, compute 14.024, collect 0.213)
+    measured #0:    15.3601 s  (distribute 0.478, compute 14.654, collect 0.228)
+    measured #1:    14.5994 s  (distribute 0.483, compute 13.894, collect 0.222)
+    measured #2:    15.1092 s  (distribute 0.449, compute 14.400, collect 0.260)
+    measured #3:    14.9819 s  (distribute 0.501, compute 14.244, collect 0.237)
+    measured #4:    14.6075 s  (distribute 0.473, compute 13.914, collect 0.220)
+dist w=2 t=1 n=4000: starting 2 worker(s)
+  cluster ready in 18.2 s
+    warmup   #0:    11.2601 s  (distribute 1.419, compute 9.389, collect 0.453)
+    warmup   #1:     9.7460 s  (distribute 0.813, compute 8.696, collect 0.237)
+    warmup   #2:     8.3403 s  (distribute 0.531, compute 7.589, collect 0.220)
+    measured #0:     8.6745 s  (distribute 0.477, compute 7.992, collect 0.206)
+    measured #1:     8.9866 s  (distribute 0.573, compute 8.198, collect 0.216)
+    measured #2:     8.7358 s  (distribute 0.495, compute 8.023, collect 0.218)
+    measured #3:     8.6416 s  (distribute 0.480, compute 7.942, collect 0.220)
+    measured #4:     8.4504 s  (distribute 0.622, compute 7.611, collect 0.217)
+dist w=4 t=1 n=4000: starting 4 worker(s)
+  cluster ready in 19.0 s
+    warmup   #0:     8.0676 s  (distribute 1.472, compute 6.140, collect 0.455)
+    warmup   #1:     5.8718 s  (distribute 0.882, compute 4.780, collect 0.210)
+    warmup   #2:     5.5318 s  (distribute 0.547, compute 4.736, collect 0.249)
+    measured #0:     5.2017 s  (distribute 0.474, compute 4.511, collect 0.217)
+    measured #1:     5.6933 s  (distribute 0.540, compute 4.912, collect 0.242)
+    measured #2:     5.9718 s  (distribute 0.461, compute 5.281, collect 0.230)
+    measured #3:     6.2412 s  (distribute 0.572, compute 5.346, collect 0.323)
+    measured #4:     5.5459 s  (distribute 0.509, compute 4.812, collect 0.224)
+dist w=8 t=1 n=4000: starting 8 worker(s)
+  cluster ready in 24.3 s
+    warmup   #0:     6.1710 s  (distribute 1.505, compute 4.201, collect 0.465)
+    warmup   #1:     4.5537 s  (distribute 0.863, compute 3.451, collect 0.239)
+    warmup   #2:     4.0626 s  (distribute 0.486, compute 3.337, collect 0.240)
+    measured #0:     3.9425 s  (distribute 0.506, compute 3.216, collect 0.221)
+    measured #1:     3.9633 s  (distribute 0.464, compute 3.276, collect 0.223)
+    measured #2:     4.0258 s  (distribute 0.503, compute 3.307, collect 0.216)
+    measured #3:     3.6872 s  (distribute 0.474, compute 2.989, collect 0.224)
+    measured #4:     3.8749 s  (distribute 0.478, compute 3.173, collect 0.224)
+dist w=16 t=1 n=4000: starting 16 worker(s)
+  cluster ready in 32.9 s
+    warmup   #0:     7.2278 s  (distribute 1.521, compute 5.136, collect 0.571)
+    warmup   #1:     5.2237 s  (distribute 1.167, compute 3.788, collect 0.269)
+    warmup   #2:     7.8005 s  (distribute 0.631, compute 6.247, collect 0.922)
+    measured #0:     6.5185 s  (distribute 2.276, compute 3.892, collect 0.350)
+    measured #1:     4.8381 s  (distribute 0.642, compute 3.906, collect 0.290)
+    measured #2:     5.0152 s  (distribute 0.692, compute 4.069, collect 0.254)
+    measured #3:     4.5377 s  (distribute 0.494, compute 3.828, collect 0.216)
+    measured #4:     5.0550 s  (distribute 0.798, compute 4.034, collect 0.223)
+dist w=1 t=16 n=4000: starting 1 worker(s)
+  cluster ready in 11.6 s
+    warmup   #0:     6.6870 s  (distribute 3.161, compute 2.865, collect 0.661)
+    warmup   #1:     5.6236 s  (distribute 1.833, compute 3.098, collect 0.692)
+    warmup   #2:     5.1438 s  (distribute 2.181, compute 2.486, collect 0.476)
+    measured #0:     3.7348 s  (distribute 1.099, compute 2.255, collect 0.381)
+    measured #1:     3.1868 s  (distribute 0.982, compute 1.929, collect 0.275)
+    measured #2:     2.6236 s  (distribute 0.641, compute 1.749, collect 0.234)
+    measured #3:     2.2958 s  (distribute 0.492, compute 1.558, collect 0.246)
+    measured #4:     2.6759 s  (distribute 0.833, compute 1.618, collect 0.225)
+dist w=2 t=8 n=4000: starting 2 worker(s)
+  cluster ready in 16.7 s
+    warmup   #0:     4.0914 s  (distribute 1.156, compute 2.500, collect 0.435)
+    warmup   #1:     3.0571 s  (distribute 0.771, compute 2.057, collect 0.229)
+    warmup   #2:     2.7316 s  (distribute 0.494, compute 2.000, collect 0.237)
+    measured #0:     2.3763 s  (distribute 0.482, compute 1.671, collect 0.224)
+    measured #1:     2.4023 s  (distribute 0.493, compute 1.690, collect 0.220)
+    measured #2:     2.5923 s  (distribute 0.491, compute 1.883, collect 0.218)
+    measured #3:     2.3925 s  (distribute 0.519, compute 1.655, collect 0.219)
+    measured #4:     2.4739 s  (distribute 0.495, compute 1.759, collect 0.220)
+dist w=4 t=4 n=4000: starting 4 worker(s)
+  cluster ready in 22.0 s
+    warmup   #0:     4.1157 s  (distribute 1.292, compute 2.402, collect 0.422)
+    warmup   #1:     3.0577 s  (distribute 0.698, compute 2.111, collect 0.249)
+    warmup   #2:     2.5198 s  (distribute 0.478, compute 1.815, collect 0.226)
+    measured #0:     2.6090 s  (distribute 0.492, compute 1.875, collect 0.242)
+    measured #1:     2.5122 s  (distribute 0.493, compute 1.791, collect 0.229)
+    measured #2:     2.3854 s  (distribute 0.460, compute 1.695, collect 0.230)
+    measured #3:     2.4415 s  (distribute 0.464, compute 1.745, collect 0.233)
+    measured #4:     2.4491 s  (distribute 0.474, compute 1.754, collect 0.221)
+dist w=8 t=2 n=4000: starting 8 worker(s)
+  cluster ready in 24.6 s
+    warmup   #0:     4.3203 s  (distribute 1.334, compute 2.544, collect 0.442)
+    warmup   #1:     3.9755 s  (distribute 0.740, compute 2.950, collect 0.285)
+    warmup   #2:     3.4678 s  (distribute 0.615, compute 2.585, collect 0.268)
+    measured #0:     3.4195 s  (distribute 0.643, compute 2.521, collect 0.255)
+    measured #1:     2.8570 s  (distribute 0.558, compute 2.080, collect 0.219)
+    measured #2:     2.9289 s  (distribute 0.463, compute 2.233, collect 0.232)
+    measured #3:     2.6751 s  (distribute 0.456, compute 1.992, collect 0.227)
+    measured #4:     2.8546 s  (distribute 0.473, compute 2.161, collect 0.220)

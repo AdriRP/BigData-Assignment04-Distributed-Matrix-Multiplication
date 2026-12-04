@@ -1,0 +1,204 @@
+check,configuration,detail,result
+Java self-test (container),all,85/85 cases,PASS
+vs NumPy within rounding tolerance,seq n=500,"max|err|=6.395e-14, max err/tol=4.739e-03",PASS
+vs NumPy within rounding tolerance,dist w=16 t=1 n=500,"max|err|=6.395e-14, max err/tol=4.739e-03",PASS
+vs NumPy within rounding tolerance,seq n=1000,"max|err|=1.350e-13, max err/tol=2.427e-03",PASS
+vs NumPy within rounding tolerance,dist w=16 t=1 n=1000,"max|err|=1.350e-13, max err/tol=2.427e-03",PASS
+vs NumPy within rounding tolerance,seq n=2000,"max|err|=2.984e-13, max err/tol=1.339e-03",PASS
+vs NumPy within rounding tolerance,dist w=16 t=1 n=2000,"max|err|=2.984e-13, max err/tol=1.339e-03",PASS
+vs NumPy within rounding tolerance,seq n=4000,"max|err|=6.679e-13, max err/tol=7.486e-04",PASS
+vs NumPy within rounding tolerance,dist w=16 t=1 n=4000,"max|err|=6.679e-13, max err/tol=7.486e-04",PASS
+bit-identical to the sequential baseline,basic w=1 t=1 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=1 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=2 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=4 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=8 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=16 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=1 t=1 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=2 t=1 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=4 t=1 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=8 t=1 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=16 t=1 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=1 t=16 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=2 t=8 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=4 t=4 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=8 t=2 n=500,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,basic w=1 t=1 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=1 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=2 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=4 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=8 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=16 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=1 t=1 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=2 t=1 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=4 t=1 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=8 t=1 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=16 t=1 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=1 t=16 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=2 t=8 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=4 t=4 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=8 t=2 n=1000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,basic w=1 t=1 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=1 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=2 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=4 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=8 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=16 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=1 t=1 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=2 t=1 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=4 t=1 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=8 t=1 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=16 t=1 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=1 t=16 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=2 t=8 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=4 t=4 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=8 t=2 n=2000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=1 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=2 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=4 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=8 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,par w=1 t=16 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=1 t=1 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=2 t=1 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=4 t=1 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=8 t=1 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=16 t=1 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=1 t=16 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=2 t=8 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=4 t=4 n=4000,same SHA-256 of C,PASS
+bit-identical to the sequential baseline,dist w=8 t=2 n=4000,same SHA-256 of C,PASS
+identical checksum in every sample,basic w=1 t=1 n=500,,PASS
+identical checksum in every sample,basic w=1 t=1 n=1000,,PASS
+identical checksum in every sample,basic w=1 t=1 n=2000,,PASS
+identical checksum in every sample,dist w=1 t=1 n=500,,PASS
+identical checksum in every sample,dist w=1 t=1 n=1000,,PASS
+identical checksum in every sample,dist w=1 t=1 n=2000,,PASS
+identical checksum in every sample,dist w=1 t=1 n=4000,,PASS
+identical checksum in every sample,dist w=1 t=16 n=500,,PASS
+identical checksum in every sample,dist w=1 t=16 n=1000,,PASS
+identical checksum in every sample,dist w=1 t=16 n=2000,,PASS
+identical checksum in every sample,dist w=1 t=16 n=4000,,PASS
+identical checksum in every sample,dist w=2 t=1 n=500,,PASS
+identical checksum in every sample,dist w=2 t=1 n=1000,,PASS
+identical checksum in every sample,dist w=2 t=1 n=2000,,PASS
+identical checksum in every sample,dist w=2 t=1 n=4000,,PASS
+identical checksum in every sample,dist w=2 t=8 n=500,,PASS
+identical checksum in every sample,dist w=2 t=8 n=1000,,PASS
+identical checksum in every sample,dist w=2 t=8 n=2000,,PASS
+identical checksum in every sample,dist w=2 t=8 n=4000,,PASS
+identical checksum in every sample,dist w=4 t=1 n=500,,PASS
+identical checksum in every sample,dist w=4 t=1 n=1000,,PASS
+identical checksum in every sample,dist w=4 t=1 n=2000,,PASS
+identical checksum in every sample,dist w=4 t=1 n=4000,,PASS
+identical checksum in every sample,dist w=4 t=4 n=500,,PASS
+identical checksum in every sample,dist w=4 t=4 n=1000,,PASS
+identical checksum in every sample,dist w=4 t=4 n=2000,,PASS
+identical checksum in every sample,dist w=4 t=4 n=4000,,PASS
+identical checksum in every sample,dist w=8 t=1 n=500,,PASS
+identical checksum in every sample,dist w=8 t=1 n=1000,,PASS
+identical checksum in every sample,dist w=8 t=1 n=2000,,PASS
+identical checksum in every sample,dist w=8 t=1 n=4000,,PASS
+identical checksum in every sample,dist w=8 t=2 n=500,,PASS
+identical checksum in every sample,dist w=8 t=2 n=1000,,PASS
+identical checksum in every sample,dist w=8 t=2 n=2000,,PASS
+identical checksum in every sample,dist w=8 t=2 n=4000,,PASS
+identical checksum in every sample,dist w=16 t=1 n=500,,PASS
+identical checksum in every sample,dist w=16 t=1 n=1000,,PASS
+identical checksum in every sample,dist w=16 t=1 n=2000,,PASS
+identical checksum in every sample,dist w=16 t=1 n=4000,,PASS
+identical checksum in every sample,par w=1 t=1 n=500,,PASS
+identical checksum in every sample,par w=1 t=1 n=1000,,PASS
+identical checksum in every sample,par w=1 t=1 n=2000,,PASS
+identical checksum in every sample,par w=1 t=1 n=4000,,PASS
+identical checksum in every sample,par w=1 t=2 n=500,,PASS
+identical checksum in every sample,par w=1 t=2 n=1000,,PASS
+identical checksum in every sample,par w=1 t=2 n=2000,,PASS
+identical checksum in every sample,par w=1 t=2 n=4000,,PASS
+identical checksum in every sample,par w=1 t=4 n=500,,PASS
+identical checksum in every sample,par w=1 t=4 n=1000,,PASS
+identical checksum in every sample,par w=1 t=4 n=2000,,PASS
+identical checksum in every sample,par w=1 t=4 n=4000,,PASS
+identical checksum in every sample,par w=1 t=8 n=500,,PASS
+identical checksum in every sample,par w=1 t=8 n=1000,,PASS
+identical checksum in every sample,par w=1 t=8 n=2000,,PASS
+identical checksum in every sample,par w=1 t=8 n=4000,,PASS
+identical checksum in every sample,par w=1 t=16 n=500,,PASS
+identical checksum in every sample,par w=1 t=16 n=1000,,PASS
+identical checksum in every sample,par w=1 t=16 n=2000,,PASS
+identical checksum in every sample,par w=1 t=16 n=4000,,PASS
+identical checksum in every sample,seq w=1 t=1 n=500,,PASS
+identical checksum in every sample,seq w=1 t=1 n=1000,,PASS
+identical checksum in every sample,seq w=1 t=1 n=2000,,PASS
+identical checksum in every sample,seq w=1 t=1 n=4000,,PASS
+one step record per worker and sample,dist w=1 t=1 n=500,,PASS
+driver traffic covers the matrices,dist w=1 t=1 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=1 t=1 n=1000,,PASS
+driver traffic covers the matrices,dist w=1 t=1 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=1 t=1 n=2000,,PASS
+driver traffic covers the matrices,dist w=1 t=1 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=1 t=1 n=4000,,PASS
+driver traffic covers the matrices,dist w=1 t=1 n=4000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=1 t=16 n=500,,PASS
+driver traffic covers the matrices,dist w=1 t=16 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=1 t=16 n=1000,,PASS
+driver traffic covers the matrices,dist w=1 t=16 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=1 t=16 n=2000,,PASS
+driver traffic covers the matrices,dist w=1 t=16 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=1 t=16 n=4000,,PASS
+driver traffic covers the matrices,dist w=1 t=16 n=4000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=2 t=1 n=500,,PASS
+driver traffic covers the matrices,dist w=2 t=1 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=2 t=1 n=1000,,PASS
+driver traffic covers the matrices,dist w=2 t=1 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=2 t=1 n=2000,,PASS
+driver traffic covers the matrices,dist w=2 t=1 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=2 t=1 n=4000,,PASS
+driver traffic covers the matrices,dist w=2 t=1 n=4000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=2 t=8 n=500,,PASS
+driver traffic covers the matrices,dist w=2 t=8 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=2 t=8 n=1000,,PASS
+driver traffic covers the matrices,dist w=2 t=8 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=2 t=8 n=2000,,PASS
+driver traffic covers the matrices,dist w=2 t=8 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=2 t=8 n=4000,,PASS
+driver traffic covers the matrices,dist w=2 t=8 n=4000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=4 t=1 n=500,,PASS
+driver traffic covers the matrices,dist w=4 t=1 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=4 t=1 n=1000,,PASS
+driver traffic covers the matrices,dist w=4 t=1 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=4 t=1 n=2000,,PASS
+driver traffic covers the matrices,dist w=4 t=1 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=4 t=1 n=4000,,PASS
+driver traffic covers the matrices,dist w=4 t=1 n=4000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=4 t=4 n=500,,PASS
+driver traffic covers the matrices,dist w=4 t=4 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=4 t=4 n=1000,,PASS
+driver traffic covers the matrices,dist w=4 t=4 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=4 t=4 n=2000,,PASS
+driver traffic covers the matrices,dist w=4 t=4 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=4 t=4 n=4000,,PASS
+driver traffic covers the matrices,dist w=4 t=4 n=4000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=8 t=1 n=500,,PASS
+driver traffic covers the matrices,dist w=8 t=1 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=8 t=1 n=1000,,PASS
+driver traffic covers the matrices,dist w=8 t=1 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=8 t=1 n=2000,,PASS
+driver traffic covers the matrices,dist w=8 t=1 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=8 t=1 n=4000,,PASS
+driver traffic covers the matrices,dist w=8 t=1 n=4000,"min sent 1.002 x 16n^2, min received 1.001 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=8 t=2 n=500,,PASS
+driver traffic covers the matrices,dist w=8 t=2 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=8 t=2 n=1000,,PASS
+driver traffic covers the matrices,dist w=8 t=2 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=8 t=2 n=2000,,PASS
+driver traffic covers the matrices,dist w=8 t=2 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=8 t=2 n=4000,,PASS
+driver traffic covers the matrices,dist w=8 t=2 n=4000,"min sent 1.002 x 16n^2, min received 1.001 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=16 t=1 n=500,,PASS
+driver traffic covers the matrices,dist w=16 t=1 n=500,"min sent 1.003 x 16n^2, min received 1.003 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=16 t=1 n=1000,,PASS
+driver traffic covers the matrices,dist w=16 t=1 n=1000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=16 t=1 n=2000,,PASS
+driver traffic covers the matrices,dist w=16 t=1 n=2000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
+one step record per worker and sample,dist w=16 t=1 n=4000,,PASS
+driver traffic covers the matrices,dist w=16 t=1 n=4000,"min sent 1.002 x 16n^2, min received 1.002 x 8n^2 bytes",PASS
